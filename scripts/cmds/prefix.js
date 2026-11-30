@@ -180,7 +180,7 @@ module.exports = {
 ╭❂📘❂╮  ᴄᴍɴᴅ ᴍᴇɴᴜ: ${threadPrefix}help
 ╰❂⏰❂╯  ᴛɪᴍᴇ: ${currentTime}
 ╭❂⏳❂╮  ᴜᴘᴛɪᴍᴇ: ${uptime}
-╰❂👑❂╯  ᴅᴇᴠ: RaiHan`
+╰❂👑❂╯  ᴅᴇᴠ: Ry Samir `
       );
     }
   }
